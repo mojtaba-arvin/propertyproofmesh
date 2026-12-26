@@ -1,6 +1,6 @@
 # PropertyProofMesh
 
-<escape>**Status: candidate — product readiness is deferred.**</escape>
+**Status: candidate — product readiness is deferred.**
 
 PropertyProofMesh is a proposed explainable real-estate valuation concept focused on Iran. The intended outcome is a reviewable property-price range supported by comparable properties, relevant property attributes, local-market context, and explicit uncertainty.
 
