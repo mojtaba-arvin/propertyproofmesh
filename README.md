@@ -1,4 +1,20 @@
-# GitHub Repository Bootstrap
+# PropertyProofMesh
+
+**Status: candidate — product readiness is deferred.**
+
+PropertyProofMesh is a proposed explainable real-estate valuation concept focused on Iran. The intended direction is a reviewable property-price range supported by comparable properties, relevant property attributes, local-market context, and explicit uncertainty. This is a concept only. No valuation algorithm, production data source, benchmark, or accuracy claim is implemented or verified. Do not use this repository as a source of property valuations.
+
+Potential users include buyers, property owners, real-estate agents, investors, listing platforms, asset managers, and financial institutions. These are candidate user groups, not validated customers or approved deployment commitments.
+
+The concept is decision support, not a replacement for qualified real-estate professionals. It is not a certified appraisal and must not be used as the basis for lending, collateral, financial, or regulated decisions.
+
+**Product implementation is deferred** until data rights and permitted purpose, privacy and retention, valuation methodology, uncertainty calibration, human review, regulatory boundaries, benchmark evidence, and an accountable product owner are established.
+
+The sections below describe the inherited Bootstrap engineering baseline and repository operating procedures; they do not claim that PropertyProofMesh product functionality exists.
+
+---
+
+# GitHub Repository Bootstrap — engineering baseline
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
@@ -6,7 +22,7 @@
 
 A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+The Bootstrap source repository is the maintained implementation and canonical GitHub template source. PropertyProofMesh uses its versioned engineering baseline. It supports three deliberate workflows:
 
 - **Initialize** new repositories from a reusable engineering baseline.
 - **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
