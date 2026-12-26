@@ -2,7 +2,7 @@
 
 **Status: candidate — product readiness is deferred.**
 
-PropertyProofMesh is a proposed explainable real-estate valuation concept focused on Iran. The intended direction is a reviewable property-price range supported by comparable properties, relevant property attributes, local-market context, and explicit uncertainty. This is a concept only: no valuation algorithm, production data source, benchmark, or accuracy claim is implemented or verified.
+PropertyProofMesh is a proposed explainable real-estate valuation concept focused on Iran. The intended direction is a reviewable property-price range supported by comparable properties, relevant property attributes, local-market context, and explicit uncertainty. This is a concept only. No valuation algorithm, production data source, benchmark, or accuracy claim is implemented or verified. Do not use this repository as a source of property valuations.
 
 Potential users include buyers, property owners, real-estate agents, investors, listing platforms, asset managers, and financial institutions. These are candidate user groups, not validated customers or approved deployment commitments.
 
