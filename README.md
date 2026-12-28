@@ -4,7 +4,7 @@
 
 Read the current evidence and no-go criteria in [Product Readiness and Evidence Gates](docs/product-readiness-evidence.md). The checklist is a record of what must be verified; it is not evidence that any gate has passed.
 
-PropertyProofMesh is a proposed explainable real-estate valuation decision-support concept focused on Iran. The intended direction is a reviewable property-value range supported by comparable properties, relevant property attributes, local-market context, visible assumptions, and explicit uncertainty. It is a concept only: no valuation algorithm, production data source, benchmark, or accuracy result is implemented or verified. Do not use this repository as a source of property valuations.
+PropertyProofMesh is a proposed explainable real-estate valuation decision-support concept focused on Iran. The intended direction is a reviewable property-value range supported by comparable properties, relevant property attributes, local-market context, visible assumptions, and explicit uncertainty. It is a concept only. No valuation algorithm, production data source, benchmark, or accuracy result is implemented or verified. Do not use this repository as a source of property valuations.
 
 Potential users include buyers, sellers/property owners, real-estate agents, investors, listing platforms, asset managers, and financial institutions. These are candidate audiences, not validated customers or approved deployment commitments. The first user, buyer, geography, property type, and workflow remain open.
 
