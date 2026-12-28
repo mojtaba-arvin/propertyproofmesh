@@ -4,20 +4,28 @@
 
 Read the current evidence and no-go criteria in [Product Readiness and Evidence Gates](docs/product-readiness-evidence.md). The checklist is a record of what must be verified; it is not evidence that any gate has passed.
 
+PropertyProofMesh is a proposed explainable real-estate valuation decision-support concept focused on Iran. The intended direction is a reviewable property-value range supported by comparable properties, relevant property attributes, local-market context, visible assumptions, and explicit uncertainty. It is a concept only: no valuation algorithm, production data source, benchmark, or accuracy result is implemented or verified. Do not use this repository as a source of property valuations.
 
-PropertyProofMesh is a proposed explainable real-estate valuation concept focused on Iran. The intended direction is a reviewable property-price range supported by comparable properties, relevant property attributes, local-market context, and explicit uncertainty. This is a concept only. No valuation algorithm, production data source, benchmark, or accuracy claim is implemented or verified. Do not use this repository as a source of property valuations.
+Potential users include buyers, sellers/property owners, real-estate agents, investors, listing platforms, asset managers, and financial institutions. These are candidate audiences, not validated customers or approved deployment commitments. The first user, buyer, geography, property type, and workflow remain open.
 
-Potential users include buyers, property owners, real-estate agents, investors, listing platforms, asset managers, and financial institutions. These are candidate user groups, not validated customers or approved deployment commitments.
+The concept is decision support, not a replacement for qualified real-estate professionals. It is not a certified appraisal and must not be used as the sole basis for lending, collateral, financial, legal, or regulated decisions.
 
-The concept is decision support, not a replacement for qualified real-estate professionals. It is not a certified appraisal and must not be used as the basis for lending, collateral, financial, or regulated decisions.
+**Product implementation remains deferred** until data rights and permitted purpose, privacy and retention, valuation methodology, uncertainty calibration, human review, regulatory/professional boundaries, benchmark evidence, and an accountable product owner are established.
 
-**Product implementation is deferred** until data rights and permitted purpose, privacy and retention, valuation methodology, uncertainty calibration, human review, regulatory boundaries, benchmark evidence, and an accountable product owner are established.
+## Product documentation
 
-The sections below describe the inherited Bootstrap engineering baseline and repository operating procedures; they do not claim that PropertyProofMesh product functionality exists.
+- [Product brief](docs/product-brief.md)
+- [Capability scope and non-goals](docs/capability-scope.md)
+- [Competitor and substitute landscape](docs/competitor-landscape.md)
+- [Naming and brand positioning](docs/naming-and-positioning.md)
+- [Product discovery questions](docs/product-discovery.md)
+- [Conceptual valuation and evidence model](docs/valuation-concept.md)
+
+The remaining sections describe the inherited GitHub Repository Bootstrap engineering baseline and repository operating procedures; they do not claim that PropertyProofMesh product functionality exists.
 
 ---
 
-# GitHub Repository Bootstrap — engineering baseline
+# Inherited GitHub Repository Bootstrap — engineering baseline
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
@@ -64,11 +72,11 @@ Agents can crash, lose context, or run concurrently. Bootstrap does not solve th
 
 This makes recovery independent of an individual agent's memory. A replacement agent can read the repository-owned index and continue from the recorded refs, while the repository retains the only write authority for the shared snapshot. The index is eventually consistent—not a transactional event ledger—and the design does not promise zero duplicate risk during the refresh gap. See [Pending Work Recovery and Auto-merge Lifecycle](docs/architecture/pending-work-recovery.md) for triggers, schema, permissions, consistency limits, and recovery rules.
 
-## Product scope
+## Bootstrap template scope
 
-See [project positioning and repository metadata](docs/project-positioning.md) for the product problem, intended audience, evidence-based category positioning, and recommended GitHub About metadata.
+See [Bootstrap project positioning and repository metadata](docs/project-positioning.md) for the template's intended audience, repository positioning, and GitHub About metadata.
 
-The product is a **repository template with safe maintenance and repository-native agent recovery**, not a repository fleet manager or autonomous agent runtime.
+The Bootstrap product is a **repository template with safe maintenance and repository-native agent recovery**, not a repository fleet manager or autonomous agent runtime.
 
 - Each destination repository remains independent and does not need this repository or the Gateway at runtime.
 - Shared updates are limited to explicitly `bootstrap-managed` paths.
