@@ -45,7 +45,7 @@ Research questions:
 
 An initial general public-web search for the exact “PropertyProofMesh” and “Property Proof Mesh” phrases did not surface a clear established real-estate valuation brand in the reviewed results. This is only a weak discovery signal. It is not a trademark search, domain availability check, company-name clearance, or freedom-to-operate opinion.
 
-The Iranian trademark database may have geographic/access limitations. Before choosing or publishing a name, conduct and document:
+The Iranian trademark database may have geographic/access limitations; a 2026 JETRO intellectual-property note reports that access to the public Iranian trademark database is restricted to users located within Iran. This has not been independently tested from this repository's environment. Before choosing or publishing a name, conduct and document:
 
 1. Exact, phonetic, visual, and conceptual searches in Persian and Latin scripts.
 2. Searches of close spellings, transliterations, spacing variants, and translations.
@@ -53,7 +53,8 @@ The Iranian trademark database may have geographic/access limitations. Before ch
 4. Review of official published notices and records, including the official gazette where relevant: https://www.rrk.ir/.
 5. International screening through WIPO's Global Brand Database: https://branddb.wipo.int/.
 6. Domain, app-store, social-handle, company-name, and competitor-confusion checks.
-7. Qualified legal review of registrability, prior rights, and intended service classes.
+7. Check the [JETRO Iran IP landscape note](https://www.jetro.go.jp/ext_images/_Ipnews/middle_east/ME_IP_Newsletter_202603-3_en.pdf) for context on public trademark-database access limitations.
+8. Qualified legal review of registrability, prior rights, and intended service classes.
 
 A missing exact-match search result does not mean a mark is available or registrable. Pending applications, similar-sounding marks, logos, and related service classes may still matter.
 
