@@ -20,7 +20,7 @@ The visible Iranian market includes several overlapping categories:
 | [Melko24](https://melko24.ir/estimate) | Apartment estimate based on neighborhood, area, and construction year; page describes median and typical range from neighborhood listing prices | Simple indicative range from advertised prices | Public page describes listing-price basis; it does not establish transaction-price access, benchmark accuracy, or representative coverage |
 | [Nik Realty](https://www.nikrealty.ir/tools/price-estimator) | Estimate from recent local and comparable listings, adjusted for attributes such as age, floor, parking, deed, and amenities; offers subsequent agent review | Comparable-based estimate and human review | Public service claims are not independently validated; data rights, coverage, and measured performance remain unknown |
 | [Sasan Real Estate](https://sasanvelenjak.com/appraisal) | Human-assisted appraisal/valuation request with comparable-property review, property details, and possible on-site inspection | Professional review and evidence-assisted valuation | Service descriptions do not establish professional credentials, independence, or legal/appraisal status for every use |
-| [Ariamarz](https://ariamraz.com/) | Secondary coverage describes online estimates using postal code/map location, local listings, and property features | Property-level estimate and listing-market context | This review is based on secondary reporting, not a verified product walkthrough; current availability and claims require direct validation |
+| [Ariamarz](https://eghtessaddigital.com/18362/) | Secondary coverage describes online estimates using postal code/map location, local listings, and property features | Property-level estimate and listing-market context | This review is based on secondary reporting, not a verified product walkthrough; current availability and claims require direct validation |
 | [Divar](https://divar.ir/) | General classifieds marketplace with a substantial property-listing category | Listing discovery and possible user substitute for market browsing | No property valuation capability is assumed from the cited listing-marketplace evidence; listing data reuse is not authorized by visibility alone |
 | [Sheypoor](https://www.sheypoor.com/) | General classifieds marketplace with property listings | Listing discovery and possible user substitute for market browsing | No property valuation capability is assumed from the cited listing-marketplace evidence; listing data reuse is not authorized by visibility alone |
 
@@ -58,6 +58,7 @@ Each hypothesis requires user research, source-rights verification, methodology 
 - Sasan appraisal service: https://sasanvelenjak.com/appraisal
 - Secondary Ariamarz coverage: https://eghtesaddigital.com/18362/
 - Iran listing-marketplace context: https://livingintehran.com/2022/03/13/top-websites-for-renting-and-buying-in-tehran/
+- Divar and Sheypoor current marketplace descriptions: https://iranian-alternatives.ir/categories/classifieds/
 
 ## Use limitation
 
